@@ -16,7 +16,8 @@
     const gap = parseFloat(getComputedStyle(track).gap) || 0;
     const distance = (slides[0].getBoundingClientRect().width + gap) * half;
     gallery.style.setProperty('--va-loop-x', -distance + 'px');
-    gallery.style.setProperty('--va-duration', Math.max(8, distance / (innerWidth < 768 ? 76 : 110)) + 's');
+    const speed = Number(gallery.dataset.vaSpeed) || (innerWidth < 768 ? 76 : 110);
+    gallery.style.setProperty('--va-duration', Math.max(8, distance / speed) + 's');
     slides.slice(half).forEach(slide => slide.setAttribute('aria-hidden', 'true'));
   };
   const prepare = async gallery => {

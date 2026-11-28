@@ -1,1 +1,1 @@
-window.OFERTA_CONFIG=Object.freeze({checkoutKit:"https://pay.wiapy.com/8YM4jR-c4yfT",checkoutColetiva:"https://pay.wiapy.com/6b0762983abee4176b743b65",checkoutColetivaEspecial:"https://pay.wiapy.com/8K61XNB0LF3"});
+window.OFERTA_CONFIG=Object.freeze({checkoutKit:"https://pay.wiapy.com/8YM4jR-c4yfT",checkoutColetiva:"https://pay.wiapy.com/6b0762983abee4176b743b65",checkoutColetivaEspecial:"https://pay.wiapy.com/8K61XNB0LF3",checkoutUpgrade:"https://pay.wiapy.com/RL179zTWyd"});
